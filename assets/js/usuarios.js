@@ -1,0 +1,1 @@
+console.log("init modulo de usuarios");
