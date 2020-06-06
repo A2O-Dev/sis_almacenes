@@ -1,1 +1,1 @@
-alert('Bienvenido al sistema de Almacenes');
+console.log('Bienvenido al sistema de Almacenes');
